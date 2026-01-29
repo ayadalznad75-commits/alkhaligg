@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تواصل معنا</title>
+
+<!-- أيقونات -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- CSS مدمج -->
+<style>
+body{
+    margin:0;
+    background:#53a8f8;
+    font-family: Arial;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    min-height:100vh;
+    padding:20px 0;
+}
+
+/* حاوية عامة */
+.wrapper{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+    width:100%;
+    max-width:400px;
+    align-items:center;
+}
+
+/* الصندوق الرئيسي */
+.container, .address-box{
+    background:white;
+    width:100%;
+    padding:25px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* صورة الشعار */
+.logo{
+    width:140px;
+    height:140px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid white;
+    background:#2e17c8;
+    margin-top:0; /* يظهر كامل */
+}
+
+/* مربعات السوشيال */
+.social{
+    width:100%;
+    max-width:300px;
+    margin:10px auto;
+    padding:18px;
+    border-radius:15px;
+    text-decoration:none;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:12px;
+}
+
+/* الألوان */
+.whatsapp{background:#25D366;}
+.facebook{background:#1877F2;}
+.instagram{background:#E1306C;}
+.phone{background:#444;}
+.tiktok{background:#010101;} /* لون أسود لتيك توك */
+
+.social i{
+    font-size:26px;
+}
+
+/* صندوق العناوين */
+.address-box{
+    background:#1877F2; /* نفس لون صندوق التواصل */
+    color:white;
+    direction:rtl;
+}
+
+.address-box h3{
+    margin-top:0;
+    text-align:center;
+}
+
+.address{
+    background:rgba(255,255,255,0.2);
+    padding:18px;
+    border-radius:12px;
+    margin-bottom:15px;
+    font-size:17px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+}
+
+.address i{
+    color:white;
+    font-size:20px;
+}
+
+/* تحسين للموبايل */
+@media (max-width:768px){
+    .wrapper{
+        width:95%;
+        gap:20px;
+    }
+    
+    .container,
+    .address-box{
+        width:100%;
+        padding:30px 20px; /* زيادة padding لارتفاع أكبر */
+        font-size:18px; /* تكبير النصوص */
+        border-radius:20px;
+    }
+
+    .social{
+        padding:18px;
+        font-size:20px; /* تكبير النصوص داخل الأزرار */
+    }
+
+    .logo{
+        width:140px;
+        height:140px;
+        margin-top:0; /* الشعار يظهر بالكامل */
+    }
+
+    .address{
+        padding:18px;
+        font-size:17px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+    <!-- الصندوق الأول: تواصل معنا -->
+    <div class="container">
+
+        <img src="algalej.jpg" class="logo">
+
+        <p class="logo-text">
+معمل الخليج لعمل كافة ابواب السلايد مانعة الذباب والرؤية و ستائر البلاك آوت   
+ </p>
+
+        <h2>تواصل معنا</h2>
+
+        <!-- رقم الهاتف أولاً -->
+        <a class="social phone" href="tel:+9647750532556">
+            <i class="fas fa-phone"></i>
+            07750532556
+        </a>
+
+        <!-- واتساب ثاني -->
+        <a class="social whatsapp" href="https://wa.me/message/QK2G54PVCYGIF1" target="_blank">
+            <i class="fab fa-whatsapp"></i>
+            WhatsApp
+        </a>
+
+        <!-- باقي التطبيقات -->
+        <a class="social facebook" href="https://www.facebook.com/share/1HdEwKLGrB/?mibextid=wwXIfr" target="_blank">
+            <i class="fab fa-facebook"></i>
+            Facebook
+        </a>
+
+        <a class="social instagram" href="https://www.instagram.com/alkha_lig" target="_blank">
+            <i class="fab fa-instagram"></i>
+            Instagram
+        </a>
+
+        <a class="social tiktok" href="https://www.tiktok.com/@al_khalig?_r=1&_t=ZS-93Tgs5Gq0v4" target="_blank">
+            <i class="fab fa-tiktok"></i>
+            TikTok
+        </a>
+
+    </div>
+
+    <!-- صندوق العناوين تحت -->
+    <div class="address-box">
+        <h3>📍 فروعنا</h3>
+
+        <div class="address">
+            <i class="fas fa-map-marker-alt"></i>
+            بغداد – الشعب – حي أور
+        </div>
+
+        <div class="address">
+            <i class="fas fa-map-marker-alt"></i>
+            صلاح الدين – سامراء – دجلة
+        </div>
+
+        <div class="address">
+            <i class="fas fa-map-marker-alt"></i>
+            السليمانية – شارى سبي
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
